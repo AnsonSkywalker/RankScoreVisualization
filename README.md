@@ -1,4 +1,11 @@
-# RankScoreVisualization
-游戏上分数据可视化
+# RankScoreVisualization数据可视化
+考虑到此软件仅由寥寥几个简单的Python脚本构成，若要下载安装本仓库，如果您不会使用Git工具，直接手动复制本仓库中的几个文件的源代码（截止到写这篇文档的时候，只有data.py和drawing.py这两个文件）后随便在你的电脑上建个文件夹、新建文件后把源码粘贴进去即可。
 
-用到了datetime、numpy、matplotlib、scipy等大概率不会随着Python预装的库。使用前请记得pip install一下
+本仓库用到了datetime、numpy、matplotlib、scipy等大概率不会随着Python预装的库。在第一次运行使用前请记得pip install一下。
+
+Python环境的安装、利用pip工具安装其他依赖库、用git工具下载部署仓库到本地这类基本操作不多赘述，请自行查阅教程。善用传统搜索引擎或是询问LLM（或者说，AI）讨要手把手教学均可。
+
+## 分数记录模块（data.py）
+在进行分数数据的可视化处理之前，首先得有可用于处理的数据才行。
+## 数据可视化模块（drawing.py）
+在得到了符合标准的csv数据表格后，用drawing.py脚本进行图表的绘制。
