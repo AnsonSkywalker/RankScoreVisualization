@@ -1,4 +1,4 @@
-# RankScoreVisualization数据可视化
+# RankScoreVisualization上分数据可视化
 考虑到此软件仅由寥寥几个简单的Python脚本构成，若要下载安装本仓库，如果您不会使用Git工具，直接手动复制本仓库中的几个文件的源代码（截止到写这篇文档的时候，只有data.py和drawing.py这两个文件）后随便在你的电脑上建个文件夹、新建文件后把源码粘贴进去即可。
 
 本仓库用到了datetime、numpy、matplotlib、scipy等大概率不会随着Python预装的库。在第一次运行使用前请记得pip install一下。
